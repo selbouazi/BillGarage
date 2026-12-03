@@ -1,13 +1,13 @@
 {
   "fuente": "https://es.wallapop.com/user/erwanj-46555843",
   "generadoPor": "scripts/sync-wallapop.mjs",
-  "generatedAt": "2026-12-02T15:30:49.793Z",
+  "generatedAt": "2026-12-03T14:15:37.254Z",
   "cars": [
     {
       "id": "ford-fiesta-2009-1330550561",
       "wallapopId": "pj948yvnl26e",
       "wallapopUrl": "https://es.wallapop.com/item/ford-fiesta-2009-1330550561",
-      "f": "5da31cefb332",
+      "f": "c5522a7c6b2d",
       "marca": "Ford",
       "modelo": "Fiesta",
       "version": "1.4 96 Titanium 5p",
@@ -73,7 +73,7 @@
         "Rueda de repuesto",
         "Muchos extras mas…."
       ],
-      "descripcion": "12 MESES DE GARANTÍA \n\nSe vende Ford Fiesta 1.4 96cv Gasolina 97.000km del 2009 5 velocidades manual\n\nVehículo en muy buen estado tanto interior como exterior, con tan solo 97.000km reales y demostrables.\nTiene desperfectos del uso nada grave. \n\n- Único propietario \n- Pegatina medioambiental C \n- ITV diciembre 2027 \n- Libro de mantenimiento \n- Distribución al dia \n- Embrague en perfecto estado \n- Revisión recién hecha \n- 4 neumáticos seminuevos \n\nEquipamiento: \n\n- Volante multifuncion \n- 2 llaves\n- Cierre centralizado \n- Sensor de aparcamiento traseros \n- Retrovisores plegables eléctricos \n- Ajuste retrovisor eléctrico \n- Elevalunas eléctricos en las 4 puertas \n- Luces automáticas \n- Sensor de lluvia \n- Ordenador de abordo \n- Puerto cable  auxiliar \n- Aire acondicionado ok \n- Calefacción ok \n- Llantas de aluminio en 15”\n- Rueda de repuesto \n- Muchos extras mas….\n\nPara mas información contactar \nSe acepta todo tipo de prueba mecánico",
+      "descripcion": "12 MESES DE GARANTÍA \n\nSe vende Ford Fiesta 1.4 96cv Gasolina 97.000km del 2009 5 velocidades manual\n\nVehículo en muy buen estado tanto interior como exterior, con tan solo 97.000km reales y demostrables.\nTiene desperfectos del uso nada grave. \n\n- Único propietario \n- Pegatina medioambiental C \n- ITV diciembre 2027 \n- Libro de mantenimiento \n- Distribución cambiada a los 95.000km\n- Embrague en perfecto estado \n- Revisión recién hecha \n- 4 neumáticos seminuevos \n\nEquipamiento: \n\n- Volante multifuncion \n- 2 llaves\n- Cierre centralizado \n- Sensor de aparcamiento traseros \n- Retrovisores plegables eléctricos \n- Ajuste retrovisor eléctrico \n- Elevalunas eléctricos en las 4 puertas \n- Luces automáticas \n- Sensor de lluvia \n- Ordenador de abordo \n- Puerto cable  auxiliar \n- Aire acondicionado ok \n- Calefacción ok \n- Llantas de aluminio en 15”\n- Rueda de repuesto \n- Muchos extras mas….\n\nPara mas información contactar \nSe acepta todo tipo de prueba mecánico",
       "wallapopTitle": "Ford Fiesta 2009",
       "itvHasta": "2027-12",
       "propietarios": 1,
