@@ -1,13 +1,13 @@
 {
   "fuente": "https://es.wallapop.com/user/erwanj-46555843",
   "generadoPor": "scripts/sync-wallapop.mjs",
-  "generatedAt": "2026-12-23T09:45:40.218Z",
+  "generatedAt": "2026-12-23T10:00:53.074Z",
   "cars": [
     {
       "id": "ford-focus-2018-1337450536",
       "wallapopId": "9jdwgg2m096k",
       "wallapopUrl": "https://es.wallapop.com/item/ford-focus-2018-1337450536",
-      "f": "bdcea1aafdf0",
+      "f": "7ef2ab0f97ac",
       "marca": "Ford",
       "modelo": "Focus",
       "version": "1.5 EcoBlue 120 Trend Edition 5p",
@@ -80,9 +80,10 @@
         "Luces automáticas",
         "Sensor de lluvia",
         "Llantas en 17",
+        "No lleva incorporado AdBlue",
         "Kit anti pinchazos"
       ],
-      "descripcion": "12 MESES DE GARANTÍA \n\nSe vende Ford Focus 1.5 ECOBLUE 120cv Diesel del 2018 198.000km con una transmisión manual de 6 velocidades \n\nVehículo en perfecto estado tanto interior como exterior, cuidado al detalle practicamente nuevo. \nCon un consumo ridículo \n\n- Único propietario \n- Pegatina medioambiental C \n- ITV Mayo 2028 \n- Libro de mantenimientos sellado completo \n- Historial completo en la Ford \n- Distribución al dia \n- Embrague en perfecto estado\n- Revisión recién hecha \n- 4 neumáticos seminuevos \n\nEquipamiento: \n\n- Apertura y cierre sin llave \n- Arranque com botón \n- Modos de conducción confort, sport, eco…\n- Volante multifuncion \n- Control crucero \n- Limitador de velocidad \n- Front asist\n- Freno mano eléctrico \n- Elevalunas eléctricos delanteros y traseros \n- Lunas oscurecidas homologadas \n- Asiento con ajuste lumbar \n- Retrovisores plegables eléctricos \n- Ajuste retrovisores eléctricos \n- Navegador GPS\n- Pantalla tactil, Bluethoot\n- Sensor de aparcamiento delantero y trasero \n- Luces automáticas \n- Sensor de lluvia \n- Llantas en 17 \n- Kit anti pinchazos \n\nPara mas información contactar \nSe acepta todo tipo de prueba mecánica",
+      "descripcion": "12 MESES DE GARANTÍA \n\nSe vende Ford Focus 1.5 ECOBLUE 120cv Diesel del 2018 198.000km con una transmisión manual de 6 velocidades \n\nVehículo en perfecto estado tanto interior como exterior, cuidado al detalle practicamente nuevo. \nCon un consumo ridículo \n\n- Único propietario \n- Pegatina medioambiental C \n- ITV Mayo 2028 \n- Libro de mantenimientos sellado completo \n- Historial completo en la Ford \n- Distribución al dia \n- Embrague en perfecto estado\n- Revisión recién hecha \n- 4 neumáticos seminuevos \n\nEquipamiento: \n\n- Apertura y cierre sin llave \n- Arranque com botón \n- Modos de conducción confort, sport, eco…\n- Volante multifuncion \n- Control crucero \n- Limitador de velocidad \n- Front asist\n- Freno mano eléctrico \n- Elevalunas eléctricos delanteros y traseros \n- Lunas oscurecidas homologadas \n- Asiento con ajuste lumbar \n- Retrovisores plegables eléctricos \n- Ajuste retrovisores eléctricos \n- Navegador GPS\n- Pantalla tactil, Bluethoot\n- Sensor de aparcamiento delantero y trasero \n- Luces automáticas \n- Sensor de lluvia \n- Llantas en 17 \n- No lleva incorporado AdBlue\n- Kit anti pinchazos \n\nPara mas información contactar \nSe acepta todo tipo de prueba mecánica",
       "wallapopTitle": "Ford Focus 2018",
       "itvHasta": "2028-05",
       "propietarios": 1,
