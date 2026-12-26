@@ -10,6 +10,7 @@ import WhatsAppFloat from "../src/components/WhatsAppFloat.jsx";
 import Home from "../src/pages/Home.jsx";
 import CarDetail from "../src/pages/CarDetail.jsx";
 import NotFound from "../src/pages/NotFound.jsx";
+import Chat from "../src/pages/Chat.jsx";
 import DesignSystem from "../src/pages/DesignSystem.jsx";
 import { AvisoLegal, Privacidad, Cookies } from "../src/pages/legal/content.jsx";
 import { cars } from "../src/data/cars.js";
@@ -40,6 +41,7 @@ results.push(["/sistema-diseno", render("/sistema-diseno", <DesignSystem />)]);
 results.push(["/aviso-legal", render("/aviso-legal", <AvisoLegal />)]);
 results.push(["/politica-privacidad", render("/politica-privacidad", <Privacidad />)]);
 results.push(["/politica-cookies", render("/politica-cookies", <Cookies />)]);
+results.push(["/chat", render("/chat", <Chat />)]);
 results.push(["/no-existe", render("/no-existe", <NotFound />)]);
 
 for (const car of cars) {

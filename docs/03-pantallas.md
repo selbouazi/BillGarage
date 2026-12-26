@@ -9,6 +9,7 @@
 /politica-privacidad    → página legal
 /politica-cookies       → página legal
 /sistema-diseno         → revisión interna de diseño (no enlazada en el menú)
+/chat                  → chat privado del vendedor, con contraseña (no enlazado; ver asistente/README.md)
 *                       → 404 (NotFound.jsx)
 ```
 

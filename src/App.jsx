@@ -1,5 +1,5 @@
-import { useEffect } from "react";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { lazy, Suspense, useEffect } from "react";
+import { BrowserRouter, Outlet, Routes, Route, useLocation } from "react-router-dom";
 import Header from "@/components/Header.jsx";
 import Footer from "@/components/Footer.jsx";
 import WhatsAppFloat from "@/components/WhatsAppFloat.jsx";
@@ -8,6 +8,9 @@ import CarDetail from "@/pages/CarDetail.jsx";
 import NotFound from "@/pages/NotFound.jsx";
 import DesignSystem from "@/pages/DesignSystem.jsx";
 import { AvisoLegal, Privacidad, Cookies } from "@/pages/legal/content.jsx";
+
+// Página privada del vendedor: no se descarga al visitar la web.
+const Chat = lazy(() => import("@/pages/Chat.jsx"));
 
 /**
  * Scroll: arriba en rutas nuevas; suave al ancla (#coches, #entrega…).
@@ -36,6 +39,18 @@ function ScrollManager() {
   return null;
 }
 
+/** Cabecera, pie y botón de WhatsApp de las páginas públicas. */
+function Publica() {
+  return (
+    <>
+      <Header />
+      <Outlet />
+      <Footer />
+      <WhatsAppFloat />
+    </>
+  );
+}
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -46,18 +61,18 @@ export default function App() {
         Saltar al contenido
       </a>
       <ScrollManager />
-      <Header />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/coches/:id" element={<CarDetail />} />
-        <Route path="/aviso-legal" element={<AvisoLegal />} />
-        <Route path="/politica-privacidad" element={<Privacidad />} />
-        <Route path="/politica-cookies" element={<Cookies />} />
-        <Route path="/sistema-diseno" element={<DesignSystem />} />
-        <Route path="*" element={<NotFound />} />
+        <Route path="/chat" element={<Suspense fallback={null}><Chat /></Suspense>} />
+        <Route element={<Publica />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/coches/:id" element={<CarDetail />} />
+          <Route path="/aviso-legal" element={<AvisoLegal />} />
+          <Route path="/politica-privacidad" element={<Privacidad />} />
+          <Route path="/politica-cookies" element={<Cookies />} />
+          <Route path="/sistema-diseno" element={<DesignSystem />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
       </Routes>
-      <Footer />
-      <WhatsAppFloat />
     </BrowserRouter>
   );
 }

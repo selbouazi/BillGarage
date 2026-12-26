@@ -78,6 +78,8 @@ npm run sync:wallapop  # inventario desde Wallapop (la Action lo hace sola cada 
 | `.github/workflows/watchdog-sync.yml` | Avisa por Issue si el sync lleva >10 h sin ejecutarse |
 | `scripts/watchdog-sync.mjs` | Lógica del vigilante (lanzable a mano con *Run workflow*) |
 | `experiments/wallapop-proxy/` | Worker de Cloudflare que evita el 403 de los runners (no entra en el build) |
+| `asistente/` | Servidor del chat privado `/chat`: fotos + audio → IA → anuncio (Cloudflare, paquete aparte; ver su `README.md`) |
+| `src/pages/Chat.jsx` + `src/lib/asistente.js` | Página `/chat` (con contraseña, sin enlazar) y su cliente |
 | `src/lib/site.js` | Datos del negocio: teléfono, redes, cifras, dirección, dominio |
 | `src/data/reviews.js` | Reseñas **reales** de Wallapop (3, aportadas por el cliente) |
 | `src/lib/whatsapp.js` | Enlaces `wa.me` con mensaje prellenado |
@@ -102,6 +104,7 @@ npm run sync:wallapop  # inventario desde Wallapop (la Action lo hace sola cada 
 | Colores, tipografías, componentes, accesibilidad, rendimiento | [`docs/04-diseno.md`](docs/04-diseno.md) |
 | Formularios, WhatsApp, fotos de coches, SEO | [`docs/05-integraciones.md`](docs/05-integraciones.md) |
 | Git, despliegue (Netlify/Cloudflare), recetas "quiero cambiar X", pendientes | [`docs/06-despliegue-y-tareas.md`](docs/06-despliegue-y-tareas.md) |
+| Chat privado que redacta anuncios (`/chat`) y WhatsApp | [`asistente/README.md`](asistente/README.md) |
 | Guía rápida de uso (humano) | [`README.md`](README.md) |
 
 ---

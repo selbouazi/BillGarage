@@ -1,0 +1,55 @@
+# Asistente de anuncios: WhatsApp → IA → Wallapop. Guía completa en README.md
+name = "billgarage-asistente"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# "confirmar": enseña el anuncio y publica al pulsar el botón.
+# "auto": publica solo si nadie lo cancela en ESPERA_AUTO_SEGUNDOS.
+MODO_PUBLICACION = "auto"
+ESPERA_AUTO_SEGUNDOS = "120"
+# Silencio que se espera tras la última foto o audio antes de contestar.
+ESPERA_SEGUNDOS = "12"
+ESPERA_WEB_SEGUNDOS = "4" # lo mismo en el chat web
+# Quién saca los datos del audio. "@cf/…" es gratis (cupo diario de Cloudflare);
+# "claude-opus-5-6" es de pago y necesita el secreto ANTHROPIC_API_KEY.
+MODELO = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+MODELO_RESERVA = "@cf/openai/gpt-oss-120b"
+# Dominios de la web desde los que se puede usar el chat, separados por comas.
+WEB_ORIGENES = "https://bill-garage.vercel.app,http://localhost:5175"
+GRAPH_VERSION = "v27.0"
+CATEGORIA_COCHES = "100"
+
+# Secretos (npx wrangler secret put NOMBRE), nunca en este archivo:
+#   CHAT_CLAVE              (la clave para entrar en /chat)
+#   WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_APP_SECRET, WHATSAPP_VERIFY_TOKEN
+#   TELEFONOS_AUTORIZADOS   (con prefijo y sin "+", separados por comas)
+#   WALLAPOP_REFRESH_TOKEN  (y ANTHROPIC_API_KEY solo si MODELO es claude-…)
+
+[ai]
+binding = "AI"
+
+# Fotos temporales (7 días): Wallapop las descarga de aquí al publicar.
+# Sin "id": wrangler crea el almacén en el primer despliegue.
+[[kv_namespaces]]
+binding = "FOTOS"
+
+[[durable_objects.bindings]]
+name = "CONVERSACION"
+class_name = "Conversacion"
+
+[[durable_objects.bindings]]
+name = "TOKEN_WALLAPOP"
+class_name = "TokenWallapop"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Conversacion", "TokenWallapop"]
+
+# Renueva el acceso a Wallapop lunes y jueves para que no caduque sin uso.
+[triggers]
+crons = ["0 8 * * MON,THU"]
+
+[observability]
+enabled = true

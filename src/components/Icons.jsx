@@ -175,3 +175,23 @@ export const IconTag = ({ className }) => (
     <circle cx="8" cy="8" r="1.4" />
   </Stroke>
 );
+
+export const IconMic = ({ className }) => (
+  <Stroke className={className}>
+    <rect x="9" y="3" width="6" height="11" rx="3" />
+    <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+  </Stroke>
+);
+
+export const IconCamera = ({ className }) => (
+  <Stroke className={className}>
+    <path d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z" />
+    <circle cx="12" cy="13" r="4" />
+  </Stroke>
+);
+
+export const IconSend = ({ className }) => (
+  <Stroke className={className}>
+    <path d="M12 20V4M5 11l7-7 7 7" />
+  </Stroke>
+);
