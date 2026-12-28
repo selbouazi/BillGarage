@@ -1,13 +1,13 @@
 {
   "fuente": "https://es.wallapop.com/user/erwanj-46555843",
   "generadoPor": "scripts/sync-wallapop.mjs",
-  "generatedAt": "2026-12-28T08:45:42.019Z",
+  "generatedAt": "2026-12-28T13:15:33.695Z",
   "cars": [
     {
       "id": "mercedes-benz-vito-2006-1338725120",
       "wallapopId": "wzyye7e8gxz5",
       "wallapopUrl": "https://es.wallapop.com/item/mercedes-benz-vito-2006-1338725120",
-      "f": "506b34efb50f",
+      "f": "194ad43af83c",
       "marca": "Mercedes-Benz",
       "modelo": "Vito",
       "version": "Combi 2.2 CDI 109 Compacta 4p",
@@ -44,7 +44,9 @@
         "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6948721279.jpg?pictureSize=W1024",
         "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6948721320.jpg?pictureSize=W1024",
         "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6948721286.jpg?pictureSize=W1024",
-        "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6948721262.jpg?pictureSize=W1024"
+        "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6948721262.jpg?pictureSize=W1024",
+        "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6949577901.jpg?pictureSize=W1024",
+        "https://cdn.wallapop.com/images/10420/m5/1i/__/c10420p1338725120/i6949577840.jpg?pictureSize=W1024"
       ],
       "equipamiento": [
         "Cierre centralizado",
